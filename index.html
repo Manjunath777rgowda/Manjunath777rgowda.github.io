@@ -12,7 +12,7 @@
 <header class="nav">
   <a class="brand" href="#top">Manjunath R<span>.</span></a>
   <nav>
-    <a href="#work">Work</a><a href="#projects">Projects</a><a href="#engineering">Engineering</a><a href="#about">About</a>
+    <a href="#work">Work</a><a href="#projects">Projects</a><a href="#architecture">Architecture</a><a href="#engineering">Engineering</a><a href="#about">About</a>
     <a class="nav-cta" href="Manjunath_R_Resume.pdf" download>Resume ↗</a>
     <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle theme">☀</button>
   </nav>
@@ -41,12 +41,12 @@
     <div class="feature-copy">
       <div class="tag">IBM · BACKEND / DISTRIBUTED SYSTEMS</div>
       <h3>Cryptographic asset discovery &amp; compliance platform</h3>
-      <p>Led backend architecture and implementation for a platform built around cryptographic asset discovery, inventory and compliance workflows.</p>
+      <p>An enterprise platform for discovering, inventorying and analyzing cryptographic assets across distributed applications and infrastructure.</p>
       <ul>
-        <li>Designed and evolved a <b>5-microservice</b> backend with Kafka-based asynchronous communication.</li>
-        <li>Worked with <b>GB-scale data collected per hour</b> and PostgreSQL datasets containing millions of records.</li>
-        <li>Reduced a key query path from roughly <b>5 minutes to 30 seconds</b> through query and data-model optimization.</li>
-        <li>Implemented security controls including request signing, replay protection and credential-safe service logging.</li>
+        <li>A <b>5-microservice</b> backend using REST for service integration and Kafka for asynchronous communication.</li>
+        <li>Handles <b>GB-scale data collected per hour</b> and PostgreSQL datasets containing millions of records.</li>
+        <li>A key query path was optimized from roughly <b>5 minutes to 30 seconds</b> through query and data-model changes.</li>
+        <li>Security controls include request signing, replay protection and credential-safe service logging.</li>
       </ul>
       <div class="chips"><span>Java</span><span>Spring Boot</span><span>Kafka</span><span>PostgreSQL</span><span>Keycloak</span><span>Open Liberty</span></div>
     </div>
@@ -66,8 +66,20 @@
   </div>
 </section>
 
+<section id="architecture" class="section">
+  <div class="section-head"><span>03</span><h2>Technical architecture</h2></div>
+  <div class="arch">
+    <div class="arch-label">Data flow</div>
+    <div class="flow"><div>Client</div><i>→</i><div>REST APIs</div><i>→</i><div>Services</div><i>→</i><div>Kafka</div><i>→</i><div>PostgreSQL</div></div>
+    <p>Services integrate over REST and decouple heavy processing through Kafka topics and consumer groups, with PostgreSQL as the system of record.</p>
+    <div class="arch-label">Security flow</div>
+    <div class="flow"><div>Authentication</div><i>→</i><div>Authorization</div><i>→</i><div>Request signing</div><i>→</i><div>Replay protection</div></div>
+    <p>Callers are authenticated and authorized, and service-to-service payloads are signed (SHA-256) and verified, with replay protection on every request.</p>
+  </div>
+</section>
+
 <section id="engineering" class="section dark-section">
-  <div class="section-head"><span>03</span><h2>Engineering principles</h2></div>
+  <div class="section-head"><span>04</span><h2>Engineering principles</h2></div>
   <div class="principles">
     <div><b>01</b><h3>Design for failure</h3><p>Distributed systems are built around failure modes, observability, recovery and clear ownership—not just happy-path functionality.</p></div>
     <div><b>02</b><h3>Make performance measurable</h3><p>Profile the bottleneck, change the architecture or query strategy, and validate the improvement with concrete measurements.</p></div>
@@ -77,7 +89,7 @@
 </section>
 
 <section id="about" class="section about">
-  <div class="section-head"><span>04</span><h2>About</h2></div>
+  <div class="section-head"><span>05</span><h2>About</h2></div>
   <div class="about-grid">
     <div><p class="large">I'm Manjunath R, a Senior Software Engineer focused on backend and distributed systems.</p><p>My work spans architecture, implementation, testing, deployment and production support. I enjoy taking complex platform problems—from data-intensive APIs and event-driven communication to cryptographic security—and turning them into maintainable systems.</p></div>
     <div class="timeline">
@@ -98,11 +110,11 @@
   <div class="eyebrow">LET'S CONNECT</div>
   <h2>Have a hard backend problem?</h2>
   <p>I'm interested in senior engineering opportunities involving distributed systems, infrastructure, cloud platforms and security.</p>
-  <div class="actions"><a class="button primary" href="mailto:manjunath.rgowda@gmail.com">Email me</a><a class="button secondary" href="https://www.linkedin.com/in/manjunath-r-236a8b152/" target="_blank" rel="noreferrer">LinkedIn ↗</a></div>
+  <div class="actions"><a class="button primary" href="mailto:manjunath777rgowda@gmail.com">Email me</a><a class="button secondary" href="https://www.linkedin.com/in/manjunath-r-236a8b152/" target="_blank" rel="noreferrer">LinkedIn ↗</a><a class="button secondary" href="https://github.com/Manjunath777rgowda" target="_blank" rel="noreferrer">GitHub ↗</a></div>
 </section>
 </main>
 
-<footer><span>© 2026 Manjunath R</span><span>Backend · Distributed Systems · Security</span><a href="#top">Back to top ↑</a></footer>
+<footer><span>© 2026 Manjunath R</span><span>Backend · Distributed Systems · Security</span><a href="https://github.com/Manjunath777rgowda" target="_blank" rel="noreferrer">GitHub ↗</a><a href="#top">Back to top ↑</a></footer>
 <script src="script.js"></script>
 </body>
 </html>
