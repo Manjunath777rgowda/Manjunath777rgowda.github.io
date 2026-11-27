@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Manjunath R — Senior Software Engineer focused on backend systems, distributed systems, cloud platforms and security.">
+<title>Manjunath R | Backend & Distributed Systems</title>
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.dataset.theme=localStorage.getItem("theme")||"dark"</script>
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="#top">Manjunath R<span>.</span></a>
+  <nav>
+    <a href="#work">Work</a><a href="#projects">Projects</a><a href="#engineering">Engineering</a><a href="#about">About</a>
+    <a class="nav-cta" href="Manjunath_R_Resume.pdf" download>Resume ↗</a>
+    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle theme">☀</button>
+  </nav>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="eyebrow">SENIOR SOFTWARE ENGINEER · BENGALURU</div>
+  <h1>Building backend systems that <em>scale, communicate and endure.</em></h1>
+  <p class="lede">I design and build reliable backend platforms, distributed services and security-focused systems using Java, Spring Boot, Kafka, PostgreSQL and cloud technologies.</p>
+  <div class="actions">
+    <a class="button primary" href="#work">Explore my work</a>
+    <a class="button secondary" href="https://github.com/Manjunath777rgowda" target="_blank" rel="noreferrer">GitHub ↗</a>
+  </div>
+  <div class="metrics">
+    <div><strong>8+</strong><span>years engineering</span></div>
+    <div><strong>5 min → 30 sec</strong><span>query optimization</span></div>
+    <div><strong>500+</strong><span>API test cases</span></div>
+    <div><strong>US Patent</strong><span>cryptographic asset integration</span></div>
+  </div>
+</section>
+
+<section id="work" class="section">
+  <div class="section-head"><span>01</span><h2>Selected work</h2></div>
+  <article class="featured">
+    <div class="feature-copy">
+      <div class="tag">IBM · BACKEND / DISTRIBUTED SYSTEMS</div>
+      <h3>Cryptographic asset discovery &amp; compliance platform</h3>
+      <p>Led backend architecture and implementation for a platform built around cryptographic asset discovery, inventory and compliance workflows.</p>
+      <ul>
+        <li>Designed and evolved a <b>5-microservice</b> backend with Kafka-based asynchronous communication.</li>
+        <li>Worked with <b>GB-scale data collected per hour</b> and PostgreSQL datasets containing millions of records.</li>
+        <li>Reduced a key query path from roughly <b>5 minutes to 30 seconds</b> through query and data-model optimization.</li>
+        <li>Implemented security controls including request signing, replay protection and credential-safe service logging.</li>
+      </ul>
+      <div class="chips"><span>Java</span><span>Spring Boot</span><span>Kafka</span><span>PostgreSQL</span><span>Keycloak</span><span>Open Liberty</span></div>
+    </div>
+    <div class="feature-side"><span class="big-number">90%</span><span>reduction in the optimized query path</span></div>
+  </article>
+</section>
+
+<section id="projects" class="section">
+  <div class="section-head"><span>02</span><h2>Projects</h2></div>
+  <div class="grid">
+    <article class="card"><div class="tag">TEST AUTOMATION</div><h3>REST API Test Engine</h3><p>Reusable backend testing framework with parameterized components and CI/CD regression automation.</p><div class="impact">500+ cases · ~95% API coverage · ~90% manual testing automated</div><div class="chips"><span>Python</span><span>REST</span><span>CI/CD</span></div></article>
+    <article class="card"><div class="tag">SECURITY</div><h3>Zero-trust service communication</h3><p>Designed internal service-to-service protection using dynamic key pairs, SHA-256 payload signing, verification interceptors and replay protection.</p><div class="impact">Threat model · request integrity · credential protection</div><div class="chips"><span>Cryptography</span><span>Java</span><span>Microservices</span></div></article>
+    <article class="card"><div class="tag">WATSONX CHALLENGE</div><h3>PQC Crypto-Agility</h3><p>Proposed an AI-agent-driven workflow for discovering quantum-vulnerable cryptography, assessing migration risk and generating replacement patches.</p><div class="impact">CBOM discovery · PQC migration · human approval gate</div><div class="chips"><span>PQC</span><span>CycloneDX</span><span>AI Agents</span></div></article>
+    <article class="card"><div class="tag">PLATFORM ENGINEERING</div><h3>Nuvelink V2</h3><p>Led a 5-person engineering team through a monolith-to-microservices modernization for a customer-facing middleware platform.</p><div class="impact">4 Spring Boot microservices · AWS · Azure · GCP</div><div class="chips"><span>Java</span><span>Spring Boot</span><span>Cloud</span></div></article>
+    <article class="card"><div class="tag">DEVELOPER PRODUCTIVITY · OPEN SOURCE</div><h3>DB2 / z/OS Query Platform</h3><p>Built and open-sourced a browser-based query platform with IBM Bob/MCP integration, enabling self-service database exploration and debugging.</p><div class="impact">Query and validation cycles from minutes to seconds</div><div class="chips"><span>Db2</span><span>z/OS</span><span>MCP</span></div></article>
+    <article class="card"><div class="tag">MODERNIZATION</div><h3>Open Liberty / Jakarta EE migration</h3><p>Led the move from container-based deployment to a native Open Liberty runtime, consolidating services to simplify networking and reduce memory overhead. Mentored 4 engineers through the Spring-to-Jakarta EE transition.</p><div class="impact">Unified runtime · CDI · JAX-RS · CBOM export with CycloneDX</div><div class="chips"><span>Jakarta EE</span><span>Open Liberty</span><span>CycloneDX</span></div></article>
+  </div>
+</section>
+
+<section id="engineering" class="section dark-section">
+  <div class="section-head"><span>03</span><h2>Engineering principles</h2></div>
+  <div class="principles">
+    <div><b>01</b><h3>Design for failure</h3><p>Distributed systems are built around failure modes, observability, recovery and clear ownership—not just happy-path functionality.</p></div>
+    <div><b>02</b><h3>Make performance measurable</h3><p>Profile the bottleneck, change the architecture or query strategy, and validate the improvement with concrete measurements.</p></div>
+    <div><b>03</b><h3>Security is architecture</h3><p>Authentication, authorization, request integrity, replay protection and safe logging belong in the design—not as afterthoughts.</p></div>
+    <div><b>04</b><h3>Enable the team</h3><p>Architecture reviews, reusable patterns, mentoring and knowledge sharing turn individual solutions into team capability.</p></div>
+  </div>
+</section>
+
+<section id="about" class="section about">
+  <div class="section-head"><span>04</span><h2>About</h2></div>
+  <div class="about-grid">
+    <div><p class="large">I'm Manjunath R, a Senior Software Engineer focused on backend and distributed systems.</p><p>My work spans architecture, implementation, testing, deployment and production support. I enjoy taking complex platform problems—from data-intensive APIs and event-driven communication to cryptographic security—and turning them into maintainable systems.</p></div>
+    <div class="timeline">
+      <div><b>2024 — Present</b><span>IBM · Senior Staff System Design Engineer</span></div>
+      <div><b>2021 — 2024</b><span>Nuvepro · Principal Software Engineer</span></div>
+      <div><b>2018 — 2021</b><span>High Peak Software · Software Engineering</span></div>
+      <div><b>2024 — 2025</b><span>Deakin University · Master of Data Science</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="patent">
+  <div><div class="tag">PATENT</div><h2>Runtime Telemetry-Based Cryptographic Asset Integration</h2><p>US Patent Application <b>19/852447</b> · Filed October 27, 2026</p></div>
+  <a class="button secondary" href="https://patentscope.wipo.int/" target="_blank" rel="noreferrer">Patent search ↗</a>
+</section>
+
+<section class="contact">
+  <div class="eyebrow">LET'S CONNECT</div>
+  <h2>Have a hard backend problem?</h2>
+  <p>I'm interested in senior engineering opportunities involving distributed systems, infrastructure, cloud platforms and security.</p>
+  <div class="actions"><a class="button primary" href="mailto:manjunath.rgowda@gmail.com">Email me</a><a class="button secondary" href="https://www.linkedin.com/in/manjunath-r-236a8b152/" target="_blank" rel="noreferrer">LinkedIn ↗</a></div>
+</section>
+</main>
+
+<footer><span>© 2026 Manjunath R</span><span>Backend · Distributed Systems · Security</span><a href="#top">Back to top ↑</a></footer>
+<script src="script.js"></script>
+</body>
+</html>
